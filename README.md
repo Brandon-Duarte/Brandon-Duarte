@@ -2,18 +2,18 @@
 
 **Desarrollador de software** · Ingeniería de Ejecución en Computación e Informática, Universidad de Santiago de Chile (USACH) · Santiago, Chile
 
-Trabajo en **full-stack e IA aplicada**: asistentes conversacionales con arquitectura RAG, APIs REST en Java, Go y Python, y optimización multiobjetivo con algoritmos evolutivos. Actualmente curso mi Seminario de Título sobre reforzamiento de la red de salud pública frente al ACV isquémico.
+Trabajo en **full-stack e IA aplicada**: asistentes conversacionales con arquitectura RAG, APIs REST en Java, Go y Python, y optimización multiobjetivo con algoritmos evolutivos. Actualmente curso mi Trabajo de Título sobre reforzamiento de la red de salud pública frente al ACV isquémico.
 
 ---
 
 ### 🚀 Proyecto destacado
 
 #### Guía Digital Adulto Mayor — Asistente de salud con arquitectura RAG
-> Plataforma educativa de uso seguro de IA para personas mayores · USACH – Hospital de Urgencia Asistencia Pública (HUAP) · Equipo de 3 desarrolladores
+> Plataforma educativa de uso seguro de IA para personas mayores · USACH – Hospital de Urgencia Asistencia Pública (HUAP)
 
 Asistente conversacional de salud construido desde cero con un **pipeline híbrido de tres niveles** —whitelist semántica con FAISS, recuperación sobre base de conocimiento y guardrail de fuera de alcance— que resuelve las consultas frecuentes sin invocar el LLM.
 
-- **IA:** LangChain · FAISS · embeddings locales en español con `sentence-transformers` · LLM vía Groq con modelo de respaldo · calibración de umbrales de distancia L2² para reducir falsos positivos
+- **IA:** LangChain · FAISS · embeddings locales en español con `sentence-transformers` · LLM vía Groq con modelo de respaldo · calibración de umbrales de distancia para reducir falsos positivos
 - **Backend:** Python 3.12 · FastAPI · PostgreSQL · SQLAlchemy · Alembic · OAuth + JWT
 - **Frontend:** Next.js 16 · React 19 · TypeScript · TailwindCSS · panel de administración y accesibilidad para adultos mayores
 - **Infraestructura:** Docker Compose · Nginx con TLS · despliegue en servidor propio · CI en GitHub Actions
@@ -30,7 +30,7 @@ Proyectos desarrollados en contexto universitario y laboral cuyo código no es p
 
 | Proyecto | Descripción | Stack |
 |---|---|---|
-| **Seminario de Título** *(en curso)* | Optimización binaria de 3 objetivos en conflicto —cobertura por riesgo, tiempo de traslado y costo— con NSGA-II sobre 2.371 zonas censales y 287 centros de atención primaria. Evaluación con hipervolumen, ε aditivo e IGD⁺ frente a 4 métodos de referencia. | Python · pymoo · Pyomo/HiGHS · GeoPandas · OpenRouteService |
+| **Trabajo de Título** *(en curso)* | Optimización binaria de 3 objetivos en conflicto —cobertura por riesgo, tiempo de traslado y costo— con NSGA-II sobre 2.371 zonas censales y 287 centros de atención primaria. Evaluación con hipervolumen, ε aditivo e IGD⁺ frente a 4 métodos de referencia. | Python · pymoo · Pyomo/HiGHS · GeoPandas · OpenRouteService |
 | **Plataforma SDT** — CITIAPS USACH | Módulo de buzón de requerimientos sobre API heredada, asignación automática por mínima carga, endurecimiento de seguridad (roles, ClamAV, auditoría) y panel administrativo. | Go (Gin) · MongoDB · Redis · Nuxt 3 · Vuetify · Docker |
 | **Gestión histórica de vulnerabilidades** | Ingesta desde SIEM Wazuh como serie histórica con streaming y escritura por lotes a memoria constante: **3.557 registros/s sobre 6,4 M de filas**. | Java 21 · Spring Boot · PostgreSQL 16 · React 19 · Jenkins · SonarQube |
 | **ToolRent** | API REST sobre 9 entidades: préstamos con validación de elegibilidad, multas por mora, kardex de inventario y reportes. Autorización por roles con Keycloak. | Java 17 · Spring Boot 3.5 · PostgreSQL · Keycloak · JUnit 5 |
@@ -87,5 +87,5 @@ Proyectos desarrollados en contexto universitario y laboral cuyo código no es p
 
 ### 📫 Contacto
 
-[![Email](https://img.shields.io/badge/brandon.duarte@usach.cl-D14836?style=flat&logo=gmail&logoColor=white)](mailto:brandon.duarte@usach.cl)
+[![Email](https://img.shields.io/badge/brandon.duarte.dev@gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:brandon.duarte.dev@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/brandon-lee-duarte-miranda)
