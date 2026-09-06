@@ -8,27 +8,19 @@ Trabajo en **full-stack e IA aplicada**: asistentes conversacionales con arquite
 
 ### 🚀 Proyecto destacado
 
-#### [Guía Digital Adulto Mayor](https://github.com/HIN0/Guia_Digital_AdultoMayor) — Asistente de salud con arquitectura RAG
+#### Guía Digital Adulto Mayor — Asistente de salud con arquitectura RAG
 > Plataforma educativa de uso seguro de IA para personas mayores · USACH – Hospital de Urgencia Asistencia Pública (HUAP) · Equipo de 3 desarrolladores
 
 Asistente conversacional de salud construido desde cero con un **pipeline híbrido de tres niveles** —whitelist semántica con FAISS, recuperación sobre base de conocimiento y guardrail de fuera de alcance— que resuelve las consultas frecuentes sin invocar el LLM.
 
-- **IA:** LangChain · FAISS · embeddings locales en español con `sentence-transformers` · LLM vía Groq (Llama 3) con modelo de respaldo · calibración de umbrales de distancia L2² para reducir falsos positivos
+- **IA:** LangChain · FAISS · embeddings locales en español con `sentence-transformers` · LLM vía Groq con modelo de respaldo · calibración de umbrales de distancia L2² para reducir falsos positivos
 - **Backend:** Python 3.12 · FastAPI · PostgreSQL · SQLAlchemy · Alembic · OAuth + JWT
 - **Frontend:** Next.js 16 · React 19 · TypeScript · TailwindCSS · panel de administración y accesibilidad para adultos mayores
 - **Infraestructura:** Docker Compose · Nginx con TLS · despliegue en servidor propio · CI en GitHub Actions
 
-Detección de crisis de salud mental, corrección de 7 vulnerabilidades de auditoría y documentación de traspaso técnico al hospital.
+Detección de crisis de salud mental, corrección de vulnerabilidades de auditoría y documentación de traspaso técnico al hospital.
 
-**Mi aporte:** stack de IA completo (RAG, embeddings, guardrails), backend FastAPI y parte del frontend — [48 commits en `main`](https://github.com/HIN0/Guia_Digital_AdultoMayor/commits/main?author=Brandon-Duarte).
-
----
-
-### 🧩 Otros repositorios
-
-#### [iv-pkgo](https://github.com/ClMacher/iv-pkgo) — Calculadora de IVs para Pokémon GO
-Aplicación web que precalcula y rankea combinaciones de IVs por liga. Interfaz de selección con teclado y escala, filtros de ranking, búsqueda con historial y sprites/íconos de tipos servidos localmente.
-**React 19 · TypeScript · Vite · Oxlint** · scripts Node para ingesta del *game master* y precómputo de rankings.
+**Mi aporte:** stack de IA completo (RAG, embeddings, guardrails), backend FastAPI y parte del frontend.
 
 ---
 
@@ -88,4 +80,4 @@ Proyectos desarrollados en contexto universitario y laboral cuyo código no es p
 ### 📫 Contacto
 
 [![Email](https://img.shields.io/badge/brandon.duarte@usach.cl-D14836?style=flat&logo=gmail&logoColor=white)](mailto:brandon.duarte@usach.cl)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/AJUSTA)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/brandon-lee-duarte-miranda)
