@@ -1,10 +1,17 @@
-## Hola, soy Brandon Duarte 
+<div align="center">
 
-**Desarrollador de software** · Ingeniería de Ejecución en Computación e Informática, Universidad de Santiago de Chile (USACH) · Santiago, Chile
+## Hola, soy Brandon Duarte
+
+**Desarrollador de software** · IA aplicada
+
+Ingeniería de Ejecución en Computación e Informática · USACH · Santiago, Chile
+
+[![Ver mi portafolio](https://img.shields.io/badge/Ver_mi_portafolio-4F46E5?style=for-the-badge&logo=vercel&logoColor=white)](https://brandon-duarte.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/brandon-lee-duarte-miranda)
+
+</div>
 
 Trabajo en **full-stack e IA aplicada**: asistentes conversacionales con arquitectura RAG, APIs REST en Java, Go y Python, y optimización multiobjetivo con algoritmos evolutivos. Actualmente curso mi Trabajo de Título sobre reforzamiento de la red de salud pública frente al ACV isquémico.
-
-[![Portafolio](https://img.shields.io/badge/Ver_mi_portafolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://brandon-duarte.vercel.app)
 
 ---
 
@@ -69,6 +76,6 @@ Proyectos desarrollados en contexto universitario y laboral cuyo código no es p
 
 ### 📫 Contacto
 
-[![Email](https://img.shields.io/badge/brandon.duarte.dev@gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:brandon.duarte.dev@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/brandon-lee-duarte-miranda)
-[![Portafolio](https://img.shields.io/badge/Portafolio-000000?style=flat&logo=vercel&logoColor=white)](https://brandon-duarte.vercel.app)
+[![Email](https://img.shields.io/badge/brandon.duarte.dev@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:brandon.duarte.dev@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/brandon-lee-duarte-miranda)
+[![Portafolio](https://img.shields.io/badge/Portafolio-4F46E5?style=flat-square&logo=vercel&logoColor=white)](https://brandon-duarte.vercel.app)
