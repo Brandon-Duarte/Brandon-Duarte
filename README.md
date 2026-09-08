@@ -13,7 +13,7 @@ Trabajo en **full-stack e IA aplicada**: asistentes conversacionales con arquite
 #### Guía Digital Adulto Mayor — Asistente de salud con arquitectura RAG
 > Plataforma educativa de uso seguro de IA para personas mayores · USACH – Hospital de Urgencia Asistencia Pública (HUAP)
 
-Asistente conversacional de salud construido desde cero con un **pipeline híbrido de tres niveles** —whitelist semántica con FAISS, recuperación sobre base de conocimiento y guardrail de fuera de alcance— que resuelve las consultas frecuentes sin invocar el LLM.
+Asistente conversacional de salud construido desde cero con un **pipeline híbrido de tres niveles** whitelist semántica con FAISS, recuperación sobre base de conocimiento y guardrail de fuera de alcance que resuelve las consultas frecuentes sin invocar el LLM.
 
 - **IA:** LangChain · FAISS · embeddings locales en español con `sentence-transformers` · LLM vía Groq con modelo de respaldo · calibración de umbrales de distancia para reducir falsos positivos
 - **Backend:** Python 3.12 · FastAPI · PostgreSQL · SQLAlchemy · Alembic · OAuth + JWT
@@ -32,7 +32,7 @@ Proyectos desarrollados en contexto universitario y laboral cuyo código no es p
 
 | Proyecto | Descripción | Stack |
 |---|---|---|
-| **Trabajo de Título** *(en curso)* | Optimización binaria de 3 objetivos en conflicto —cobertura por riesgo, tiempo de traslado y costo— con NSGA-II sobre 2.371 zonas censales y 287 centros de atención primaria. Evaluación con hipervolumen, ε aditivo e IGD⁺ frente a 4 métodos de referencia. | Python · pymoo · Pyomo/HiGHS · GeoPandas · OpenRouteService |
+| **Trabajo de Título** *(en curso)* | Optimización binaria de 3 objetivos en conflicto cobertura por riesgo, tiempo de traslado y costo con NSGA-II sobre 2.371 zonas censales y 287 centros de atención primaria. Evaluación con hipervolumen, ε aditivo e IGD⁺ frente a 4 métodos de referencia. | Python · pymoo · Pyomo/HiGHS · GeoPandas · OpenRouteService |
 | **Plataforma SDT** — CITIAPS USACH | Módulo de buzón de requerimientos sobre API heredada, asignación automática por mínima carga, endurecimiento de seguridad (roles, ClamAV, auditoría) y panel administrativo. | Go (Gin) · MongoDB · Redis · Nuxt 3 · Vuetify · Docker |
 | **Gestión histórica de vulnerabilidades** | Ingesta desde SIEM Wazuh como serie histórica con streaming y escritura por lotes a memoria constante: **3.557 registros/s sobre 6,4 M de filas**. | Java 21 · Spring Boot · PostgreSQL 16 · React 19 · Jenkins · SonarQube |
 | **ToolRent** | API REST sobre 9 entidades: préstamos con validación de elegibilidad, multas por mora, kardex de inventario y reportes. Autorización por roles con Keycloak. | Java 17 · Spring Boot 3.5 · PostgreSQL · Keycloak · JUnit 5 |
@@ -43,47 +43,27 @@ Proyectos desarrollados en contexto universitario y laboral cuyo código no es p
 
 **Lenguajes**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+![Python, Java, Go, TypeScript, JavaScript, C](https://skillicons.dev/icons?i=py,java,go,ts,js,c)
 
 **IA y datos**
 
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
-![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat&logo=meta&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
-
-`RAG` · `embeddings` · `sentence-transformers` · `NSGA-II / pymoo` · `optimización multiobjetivo` · `GeoPandas`
+`RAG` · `LangChain` · `FAISS` · `embeddings` · `sentence-transformers` · `LLM vía Groq` · `NSGA-II / pymoo` · `optimización multiobjetivo` · `NumPy` · `pandas` · `GeoPandas`
 
 **Backend**
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
-![Gin](https://img.shields.io/badge/Gin-008ECF?style=flat&logo=gin&logoColor=white)
+![FastAPI, Spring Boot, PostgreSQL, MongoDB, Redis](https://skillicons.dev/icons?i=fastapi,spring,postgres,mongodb,redis)
 
-`API REST` · `JPA/Hibernate` · `SQLAlchemy` · `JWT` · `OAuth2` · `Keycloak`
+`API REST` · `Gin (Go)` · `JPA/Hibernate` · `SQLAlchemy` · `JWT` · `OAuth2` · `Keycloak`
 
 **Frontend**
 
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![Nuxt](https://img.shields.io/badge/Nuxt_3-00DC82?style=flat&logo=nuxtdotjs&logoColor=white)
-![Tailwind](https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+![React, Next.js, Nuxt 3, TailwindCSS, Vuetify](https://skillicons.dev/icons?i=react,nextjs,nuxtjs,tailwind,vuetify)
 
-**Datos, DevOps y seguridad**
+**DevOps y herramientas**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat&logo=jenkins&logoColor=white)
-![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat&logo=sonarqubeserver&logoColor=white)
+![Docker, Nginx, Jenkins, GitHub Actions, Git, GitHub, Linux, Vercel](https://skillicons.dev/icons?i=docker,nginx,jenkins,githubactions,git,github,linux,vercel)
 
-`pytest` · `JUnit 5` · `Mockito` · `Linux / WSL2` · `Wazuh (SIEM)`
+`SonarQube` · `Wazuh (SIEM)` · `pytest` · `JUnit 5` · `Mockito` · `WSL2`
 
 ---
 
