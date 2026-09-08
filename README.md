@@ -1,23 +1,14 @@
-## Hola, soy Brandon Duarte 👋
+## Hola, soy Brandon Duarte 
 
 **Desarrollador de software** · Ingeniería de Ejecución en Computación e Informática, Universidad de Santiago de Chile (USACH) · Santiago, Chile
 
 Trabajo en **full-stack e IA aplicada**: asistentes conversacionales con arquitectura RAG, APIs REST en Java, Go y Python, y optimización multiobjetivo con algoritmos evolutivos. Actualmente curso mi Trabajo de Título sobre reforzamiento de la red de salud pública frente al ACV isquémico.
 
-<!--
-PORTAFOLIO - seccion preparada, aun no activa.
-Para activarla cuando el sitio este publicado en Vercel:
-  a) Reemplaza TU-URL-AQUI por la URL real, aqui y en la seccion Contacto.
-  b) Quita las dos lineas de comentario que envuelven el badge de abajo.
--->
-
-<!--
-[![Portafolio](https://img.shields.io/badge/Ver_mi_portafolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](TU-URL-AQUI)
--->
+[![Portafolio](https://img.shields.io/badge/Ver_mi_portafolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://brandon-duarte.vercel.app)
 
 ---
 
-### 🚀 Proyecto destacado
+###  Proyecto destacado
 
 #### Guía Digital Adulto Mayor — Asistente de salud con arquitectura RAG
 > Plataforma educativa de uso seguro de IA para personas mayores · USACH – Hospital de Urgencia Asistencia Pública (HUAP)
@@ -29,7 +20,7 @@ Asistente conversacional de salud construido desde cero con un **pipeline híbri
 - **Frontend:** Next.js 16 · React 19 · TypeScript · TailwindCSS · panel de administración y accesibilidad para adultos mayores
 - **Infraestructura:** Docker Compose · Nginx con TLS · despliegue en servidor propio · CI en GitHub Actions
 
-Detección de crisis de salud mental, corrección de vulnerabilidades de auditoría y documentación de traspaso técnico al hospital.
+Detección de crisis de salud mental y documentación de traspaso técnico al hospital.
 
 **Mi aporte:** stack de IA completo (RAG, embeddings, guardrails), backend FastAPI y parte del frontend.
 
@@ -100,4 +91,4 @@ Proyectos desarrollados en contexto universitario y laboral cuyo código no es p
 
 [![Email](https://img.shields.io/badge/brandon.duarte.dev@gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:brandon.duarte.dev@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/brandon-lee-duarte-miranda)
-<!-- [![Portafolio](https://img.shields.io/badge/Portafolio-000000?style=flat&logo=vercel&logoColor=white)](TU-URL-AQUI) -->
+[![Portafolio](https://img.shields.io/badge/Portafolio-000000?style=flat&logo=vercel&logoColor=white)](https://brandon-duarte.vercel.app)
