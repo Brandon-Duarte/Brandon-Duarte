@@ -37,11 +37,10 @@ Detección de crisis de salud mental y documentación de traspaso técnico al ho
 
 ---
 
-### 🔓 Proyectos con código público
+### 🔓 Proyecto con código público
 
 | Proyecto | Descripción | Stack |
 |---|---|---|
-| [**VulnCheck — Gestión histórica de vulnerabilidades**](https://github.com/Brandon-Duarte/DevSecOps---Wazuh) | Ingesta de vulnerabilidades desde un SIEM Wazuh como serie histórica, que marca cada hallazgo como nuevo, persistente o remediado. Escritura por lotes a memoria constante: **3.557 registros/s, medidos con 35 mil registros**. Pipeline DevSecOps de 13 etapas en Jenkins: detectó tres vulnerabilidades críticas en el Tomcat que trae Spring Boot y, tras subir la versión, el escaneo siguiente confirmó cero críticas. | Java 17 · Spring Boot 4 · PostgreSQL 16 · React 19 · Docker · Jenkins · Gitleaks · Trivy · OWASP Dependency-Check · SonarQube · OWASP ZAP |
 | [**ToolRent**](https://github.com/Brandon-Duarte/Toolrent) | API REST de 9 entidades con préstamos, multas automáticas por mora, kardex y reportes. Autorización por roles con Keycloak (JWT). | Java 17 · Spring Boot 3.5 · PostgreSQL · React 19 · Keycloak · JUnit 5 · Docker Compose |
 
 ---
@@ -52,6 +51,7 @@ Proyectos universitarios y laborales con código privado:
 
 | Proyecto | Descripción | Stack |
 |---|---|---|
+| **VulnCheck — Gestión histórica de vulnerabilidades** | Ingesta de vulnerabilidades desde un SIEM Wazuh como serie histórica, que marca cada hallazgo como nuevo, persistente o remediado. Escritura por lotes a memoria constante: **3.557 registros/s, medidos con 35 mil registros**. Pipeline DevSecOps de 13 etapas en Jenkins: detectó tres vulnerabilidades críticas en el Tomcat que trae Spring Boot y, tras subir la versión, el escaneo siguiente confirmó cero críticas. | Java 17 · Spring Boot 4 · PostgreSQL 16 · React 19 · Docker · Jenkins · Gitleaks · Trivy · OWASP Dependency-Check · SonarQube · OWASP ZAP |
 | **Trabajo de Título** *(en curso)* | Optimización binaria de 3 objetivos en conflicto cobertura por riesgo, tiempo de traslado y costo con NSGA-II sobre 2.371 zonas censales y 193 recintos candidatos. Evaluación con hipervolumen, ε aditivo e IGD⁺ frente a 4 métodos de referencia. | Python · pymoo · Pyomo/HiGHS · GeoPandas · OpenRouteService |
 | **Plataforma SDT** — CITIAPS USACH | Módulo de buzón de requerimientos sobre API heredada, asignación automática por mínima carga, endurecimiento de seguridad (roles, ClamAV, auditoría) y panel administrativo. | Go (Gin) · MongoDB · Redis · Nuxt 3 · Vuetify · Docker |
 
