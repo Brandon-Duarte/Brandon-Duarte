@@ -2,7 +2,7 @@
 
 ## Hola, soy Brandon Duarte
 
-**Desarrollador de software** · IA aplicada
+**Desarrollador de software** · IA aplicada y seguridad
 
 Ingeniería de Ejecución en Computación e Informática · USACH · Santiago, Chile
 
@@ -11,16 +11,20 @@ Ingeniería de Ejecución en Computación e Informática · USACH · Santiago, C
 
 </div>
 
-Trabajo en **full-stack e IA aplicada**: asistentes conversacionales con arquitectura RAG, APIs REST en Java, Go y Python, y optimización multiobjetivo con algoritmos evolutivos. Actualmente curso mi Trabajo de Título sobre reforzamiento de la red de salud pública frente al ACV isquémico.
+Desarrollador de software con un año de experiencia en CITIAPS (USACH), enfocado en **IA aplicada y seguridad**. Trabajo con asistentes conversacionales RAG (LangChain, FAISS, embeddings, LLM), APIs REST en Java/Spring Boot, Go y Python/FastAPI, y pipelines DevSecOps en Jenkins. Actualmente curso mi Trabajo de Título sobre reforzamiento de la red de salud pública frente al ACV isquémico. Titulación prevista: marzo de 2027.
 
 ---
 
 ###  Proyecto destacado
 
 #### Guía Digital Adulto Mayor — Asistente de salud con arquitectura RAG
-> Plataforma educativa de uso seguro de IA para personas mayores · USACH – Hospital de Urgencia Asistencia Pública (HUAP)
+> Plataforma web educativa de uso seguro de IA para personas mayores · Equipo de 3 desarrolladores · USACH – Hospital de Urgencia Asistencia Pública (HUAP)
 
-Asistente conversacional de salud construido desde cero con un **pipeline híbrido de tres niveles** whitelist semántica con FAISS, recuperación sobre base de conocimiento y guardrail de fuera de alcance que resuelve las consultas frecuentes sin invocar el LLM.
+Construí el **stack de IA del asistente**: detección de emergencias y de crisis de salud mental antes de llamar al LLM, whitelist semántica con FAISS y recuperación sobre base de conocimiento, con LangChain, embeddings locales en español y LLM vía Groq con modelo de respaldo. Las consultas frecuentes no pasan por el LLM.
+
+Encontré y corregí una **inyección de prompt** que lograba que el asistente indicara una dosis en 2 de cada 3 intentos: limpieza de la pregunta, regla en el prompt, control de dosis en la respuesta y pruebas automáticas.
+
+**Stack del proyecto:**
 
 - **IA:** LangChain · FAISS · embeddings locales en español con `sentence-transformers` · LLM vía Groq con modelo de respaldo · calibración de umbrales de distancia para reducir falsos positivos
 - **Backend:** Python 3.12 · FastAPI · PostgreSQL · SQLAlchemy · Alembic · OAuth + JWT
@@ -29,20 +33,27 @@ Asistente conversacional de salud construido desde cero con un **pipeline híbri
 
 Detección de crisis de salud mental y documentación de traspaso técnico al hospital.
 
-**Mi aporte:** stack de IA completo (RAG, embeddings, guardrails), backend FastAPI y parte del frontend.
+**Mi aporte**, en un equipo de 3: el stack de IA del asistente, su backend en Python 3.12 / FastAPI (PostgreSQL, SQLAlchemy) y parte del frontend en Next.js 16 y React 19, con accesibilidad para adultos mayores.
+
+---
+
+### 🔓 Proyectos con código público
+
+| Proyecto | Descripción | Stack |
+|---|---|---|
+| [**VulnCheck — Gestión histórica de vulnerabilidades**](https://github.com/Brandon-Duarte/DevSecOps---Wazuh) | Ingesta de vulnerabilidades desde un SIEM Wazuh como serie histórica, que marca cada hallazgo como nuevo, persistente o remediado. Escritura por lotes a memoria constante: **3.557 registros/s, medidos con 35 mil registros**. Pipeline DevSecOps de 13 etapas en Jenkins: detectó tres vulnerabilidades críticas en el Tomcat que trae Spring Boot y, tras subir la versión, el escaneo siguiente confirmó cero críticas. | Java 17 · Spring Boot 4 · PostgreSQL 16 · React 19 · Docker · Jenkins · Gitleaks · Trivy · OWASP Dependency-Check · SonarQube · OWASP ZAP |
+| [**ToolRent**](https://github.com/Brandon-Duarte/Toolrent) | API REST de 9 entidades con préstamos, multas automáticas por mora, kardex y reportes. Autorización por roles con Keycloak (JWT). | Java 17 · Spring Boot 3.5 · PostgreSQL · React 19 · Keycloak · JUnit 5 · Docker Compose |
 
 ---
 
 ### 🎓 Trabajo académico y profesional
 
-Proyectos desarrollados en contexto universitario y laboral cuyo código no es público:
+Proyectos universitarios y laborales con código privado:
 
 | Proyecto | Descripción | Stack |
 |---|---|---|
-| **Trabajo de Título** *(en curso)* | Optimización binaria de 3 objetivos en conflicto cobertura por riesgo, tiempo de traslado y costo con NSGA-II sobre 2.371 zonas censales y 287 centros de atención primaria. Evaluación con hipervolumen, ε aditivo e IGD⁺ frente a 4 métodos de referencia. | Python · pymoo · Pyomo/HiGHS · GeoPandas · OpenRouteService |
+| **Trabajo de Título** *(en curso)* | Optimización binaria de 3 objetivos en conflicto cobertura por riesgo, tiempo de traslado y costo con NSGA-II sobre 2.371 zonas censales y 193 recintos candidatos. Evaluación con hipervolumen, ε aditivo e IGD⁺ frente a 4 métodos de referencia. | Python · pymoo · Pyomo/HiGHS · GeoPandas · OpenRouteService |
 | **Plataforma SDT** — CITIAPS USACH | Módulo de buzón de requerimientos sobre API heredada, asignación automática por mínima carga, endurecimiento de seguridad (roles, ClamAV, auditoría) y panel administrativo. | Go (Gin) · MongoDB · Redis · Nuxt 3 · Vuetify · Docker |
-| **Gestión histórica de vulnerabilidades** | Ingesta desde SIEM Wazuh como serie histórica con streaming y escritura por lotes a memoria constante: **3.557 registros/s sobre 6,4 M de filas**. | Java 21 · Spring Boot · PostgreSQL 16 · React 19 · Jenkins · SonarQube |
-| **ToolRent** | API REST sobre 9 entidades: préstamos con validación de elegibilidad, multas por mora, kardex de inventario y reportes. Autorización por roles con Keycloak. | Java 17 · Spring Boot 3.5 · PostgreSQL · Keycloak · JUnit 5 |
 
 ---
 
@@ -66,11 +77,11 @@ Proyectos desarrollados en contexto universitario y laboral cuyo código no es p
 
 ![React, Next.js, Nuxt 3, TailwindCSS, Vuetify](https://skillicons.dev/icons?i=react,nextjs,nuxtjs,tailwind,vuetify)
 
-**DevOps y herramientas**
+**DevOps, seguridad y herramientas**
 
 ![Docker, Nginx, Jenkins, GitHub Actions, Git, GitHub, Linux, Vercel](https://skillicons.dev/icons?i=docker,nginx,jenkins,githubactions,git,github,linux,vercel)
 
-`SonarQube` · `Wazuh (SIEM)` · `pytest` · `JUnit 5` · `Mockito` · `WSL2`
+`Gitleaks` · `Trivy` · `OWASP Dependency-Check` · `SonarQube` · `OWASP ZAP` · `Wazuh (SIEM)` · `pytest` · `JUnit 5` · `Mockito` · `WSL2`
 
 ---
 
